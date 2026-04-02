@@ -72,3 +72,17 @@ void mergeSort(int low, int high)
         j++;
         k++;           // step 4.e.ii
     }
+
+    while (i <= mid) // step 4.f
+    {
+        B[k] = arr[i]; // step 4.f.i
+        i++;
+        k++;           // step 4.f.ii
+    }
+
+    // copy kembali ke array utama
+    for (int x = low; x <= high; x++)
+    {
+        arr[x] = B[x];
+    }
+}
